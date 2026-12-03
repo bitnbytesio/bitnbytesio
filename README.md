@@ -181,16 +181,28 @@ Some of my repositories include developer libraries, backend utilities, tooling 
 
 ---
 
-## 📈 GitHub
+## 📊 GitHub
 
 <div align="center">
 
 <a href="https://github.com/bitnbytesio">
-  <img src="https://github-readme-stats.vercel.app/api?username=bitnbytesio&show_icons=true&hide_border=true&rank_icon=github" height="165">
+  <img src="./profile/stats.svg" alt="Harcharan Singh's GitHub Statistics" height="180" />
 </a>
 
 <a href="https://github.com/bitnbytesio">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bitnbytesio&layout=compact&hide_border=true" height="165">
+  <img src="./profile/top-langs.svg" alt="Harcharan Singh's Top Languages" height="180" />
+</a>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/bitnbytesio?tab=followers">
+  <img src="https://img.shields.io/github/followers/bitnbytesio?style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers" />
+</a>
+
+<a href="https://github.com/bitnbytesio">
+  <img src="https://img.shields.io/github/stars/bitnbytesio?style=for-the-badge&logo=github&label=Stars" alt="GitHub Stars" />
 </a>
 
 </div>
